@@ -112,7 +112,6 @@ An active long/cash XGBoost strategy was benchmarked against a passive **Buy & H
 * `notebooks/03_data_merging_feature_engineering.ipynb` – Alignment of daily sentiment with trading calendars, technical indicator computation, and $T+1$ target shifting.
 * `notebooks/04_ml_forecasting_shap_backtesting.ipynb` – Time Series Split cross-validation, Prophet/XGBoost/Stacking modelling, SHAP explainability, and €1,000 portfolio backtesting.
 * `images/` – Regression, Feature Importance, SHAP, and Backtest visualisations.
-* `docs/` – Full research paper detailing methodology, experimental results, and backtesting analysis.
 
 ---
 
